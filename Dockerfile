@@ -22,7 +22,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build -trimpath \
     -o /out/mailer ./cmd/mailer
 
 # ---- runtime stage ----
-FROM alpine:3.20
+FROM alpine:3.24
 
 # ARGs are scoped to the stage that declares them, so the build metadata must be
 # re-declared here to be visible to the image labels below.
